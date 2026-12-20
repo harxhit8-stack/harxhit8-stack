@@ -1,3 +1,6 @@
-### 🏆 GitHub Trophies
+### 📊 Stats & Status
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=harxhit8-stack&theme=tokyonight&no-frame=true&column=4)](https://github.com/ryo-ma/github-profile-trophy)
+![GitHub followers](https://img.shields.io/github/followers/harxhit8-stack?style=for-the-badge&color=58A6FF)
+![Status](https://img.shields.io/badge/Status-Always_Deploying-brightgreen?style=for-the-badge&logo=rocket&logoColor=white)
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=harxhit8-stack&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
